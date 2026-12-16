@@ -4,7 +4,7 @@ A modern, responsive, and professional personal portfolio website built with **R
 
 ## 🌐 Live Demo
 
-[View My Portfolio](YOUR_VERCEL_DEPLOYMENT_URL)
+[View My Portfolio](sudiptanandi.vercel.app)
 
 ##  About The Project
 
