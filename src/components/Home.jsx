@@ -1,5 +1,5 @@
 
-import profile from '../assets/profile.jpeg'
+import profile from '../assets/profile.jpg'
 import { FaGithub, FaLinkedinIn } from 'react-icons/fa'
 
 function Home() {
@@ -76,11 +76,6 @@ function Home() {
             </div>
 
           </div>
-
-
-
-
-
 
         </div>
 
