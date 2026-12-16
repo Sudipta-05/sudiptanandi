@@ -2,9 +2,6 @@
 
 A modern, responsive, and professional personal portfolio website built with **React.js, JavaScript, and Tailwind CSS**. This portfolio showcases my skills, projects, educational background, and contact information as a frontend developer.
 
-## 🌐 Live Demo
-
-[View My Portfolio](sudiptanandi.vercel.app)
 
 ##  About The Project
 
