@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Dark Theme */
+.dark-theme {
+  --home-bg: #050B20;
+  --text-primary: #ffffff;
+  --text-muted: #9ca3af;
+  --image-bg: #0B1530;
+
+  background-color: #080b14;
+  color: #ffffff;
+  min-height: 100vh;
+
+  --about-bg: #080B14;
+  --card-bg: #101A32;
+  --text-secondary: #d1d5db;
+
+  --skills-bg: #050B20;
+  --skills-card-bg: #0B1530;
+  --skills-text: #ffffff;
+  --skills-muted: #9ca3af;
+  --skills-border: rgba(255, 255, 255, 0.1);
+
+  --projects-bg: #080B14;
+  --projects-card-bg: #0B1530;
+  --projects-image-bg: #050B20;
+  --projects-text: #ffffff;
+  --projects-muted: #9ca3af;
+  --projects-border: rgba(255, 255, 255, 0.1);
+
+  --education-bg: #050B20;
+  --education-card-bg: #0B1530;
+  --education-text: #ffffff;
+  --education-muted: #d1d5db;
+  --education-secondary: #9ca3af;
+
+  --contact-bg: #050B20;
+  --contact-card-bg: #0B1530;
+  --contact-input-bg: #050B20;
+  --contact-text: #ffffff;
+  --contact-muted: #9ca3af;
+  --contact-label: #d1d5db;
+  --contact-border: rgba(255, 255, 255, 0.1);
+
+  --footer-bg: #080B14;
+  --footer-text: #ffffff;
+  --footer-muted: #9ca3af;
+  --footer-border: rgba(255, 255, 255, 0.1);
+
+  --navbar-bg: #080B14;
+  --navbar-text: #ffffff;
+  --navbar-muted: #d1d5db;
+  --navbar-border: rgba(255, 255, 255, 0.1);
+}
+
+/* Light Theme */
+.light-theme {
+  --home-bg: #f8fafc;
+  --text-primary: #0f172a;
+  --text-muted: #475569;
+  --image-bg: #e2e8f0;
+
+  background-color: #f8fafc;
+  color: #0f172a;
+  min-height: 100vh;
+
+  --about-bg: #f1f5f9;
+  --card-bg: #ffffff;
+  --text-secondary: #334155;
+
+  --skills-bg: #f1f5f9;
+  --skills-card-bg: #ffffff;
+  --skills-text: #0f172a;
+  --skills-muted: #64748b;
+  --skills-border: rgba(15, 23, 42, 0.12);
+
+  --projects-bg: #f1f5f9;
+  --projects-card-bg: #ffffff;
+  --projects-image-bg: #e2e8f0;
+  --projects-text: #0f172a;
+  --projects-muted: #64748b;
+  --projects-border: rgba(15, 23, 42, 0.12);
+
+  --education-bg: #f1f5f9;
+  --education-card-bg: #ffffff;
+  --education-text: #0f172a;
+  --education-muted: #334155;
+  --education-secondary: #64748b;
+
+  --contact-bg: #f1f5f9;
+  --contact-card-bg: #ffffff;
+  --contact-input-bg: #f8fafc;
+  --contact-text: #0f172a;
+  --contact-muted: #64748b;
+  --contact-label: #334155;
+  --contact-border: rgba(15, 23, 42, 0.12);
+
+  --footer-bg: #f1f5f9;
+  --footer-text: #0f172a;
+  --footer-muted: #64748b;
+  --footer-border: rgba(15, 23, 42, 0.12);
+
+  --navbar-bg: #f8fafc;
+  --navbar-text: #0f172a;
+  --navbar-muted: #475569;
+  --navbar-border: rgba(15, 23, 42, 0.12);
+}
