@@ -32,7 +32,7 @@ function Skills() {
     { name: 'JavaScript', icon: <SiJavascript />, color: 'text-blue-400' },
     { name: 'C++', icon: <SiCplusplus />, color: 'text-blue-400' },
     { name: 'C', icon: <SiC />, color: 'text-blue-400' },
-    { name: 'Python', icon: <SiPython />, color: 'text-yellow-400' },
+    { name: 'Python', icon: <SiPython />, color: 'text-blue-400' },
   ]
 
   const tools = [
