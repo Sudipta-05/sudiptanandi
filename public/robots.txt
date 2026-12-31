@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sudiptanandi.vercel.app/sitemap.xml
