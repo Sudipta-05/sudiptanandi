@@ -14,9 +14,10 @@ import {
   SiTailwindcss,
   SiVercel,
   SiGithubcopilot,
-  SiPython,
-  SiJava
-} from 'react-icons/si'
+  SiPython
+} from "react-icons/si";
+
+import { FaJava } from "react-icons/fa";
 
 import { VscVscode } from 'react-icons/vsc'
 
@@ -34,7 +35,7 @@ function Skills() {
     { name: 'C++', icon: <SiCplusplus />, color: 'text-blue-400' },
     { name: 'C', icon: <SiC />, color: 'text-blue-400' },
     { name: 'Python', icon: <SiPython />, color: 'text-blue-400' },
-    { name: 'Java', icon: <SiJava />, color: 'text-blue-400' },
+    { name: 'Java', icon: <FaJava />, color: 'text-blue-400' },
   ]
 
   const tools = [
