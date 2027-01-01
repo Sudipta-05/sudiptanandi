@@ -14,7 +14,8 @@ import {
   SiTailwindcss,
   SiVercel,
   SiGithubcopilot,
-  SiPython
+  SiPython,
+  SiJava
 } from 'react-icons/si'
 
 import { VscVscode } from 'react-icons/vsc'
@@ -33,6 +34,7 @@ function Skills() {
     { name: 'C++', icon: <SiCplusplus />, color: 'text-blue-400' },
     { name: 'C', icon: <SiC />, color: 'text-blue-400' },
     { name: 'Python', icon: <SiPython />, color: 'text-blue-400' },
+    { name: 'Java', icon: <SiJava />, color: 'text-blue-400' },
   ]
 
   const tools = [
@@ -40,7 +42,7 @@ function Skills() {
     { name: 'GitHub', icon: <FaGithub />, color: 'text-blue-400' },
     { name: 'GitHub Copilot', icon: <SiGithubcopilot />, color: 'text-blue-400' },
     { name: 'Vercel', icon: <SiVercel />, color: 'text-blue-400' },
-    { name: 'VS Code', icon: <VscVscode /> },
+    { name: 'VS Code', icon: <VscVscode /> , color: 'text-blue-400' },
   ]
 
   // Reusable Skill Card
