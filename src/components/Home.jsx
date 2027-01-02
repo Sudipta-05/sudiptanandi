@@ -1,5 +1,4 @@
 
-import profile from '../assets/profile.png'
 import { FaGithub, FaLinkedinIn } from 'react-icons/fa'
 
 function Home() {
@@ -88,7 +87,7 @@ function Home() {
             <div className="w-full h-full rounded-3xl overflow-hidden bg-(--image-bg)">
 
               <img
-                src={profile}
+                 src="/profile.png"
                 alt="Frontend Developer"
                 className="w-full h-full object-cover"
               />
