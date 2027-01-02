@@ -1,3 +1,4 @@
+```html
 <!doctype html>
 <html lang="en">
 
@@ -14,10 +15,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <!-- SEO -->
-  <title>Sudipta Nandi</title>
+  <title>Sudipta Nandi | Frontend Developer</title>
 
-  <meta name="description"
-    content="I'm Sudipta Nandi, a Frontend Developer and Computer Science Engineering student. Explore my portfolio, React projects, technical skills, education and contact information." />
+  <meta
+    name="description"
+    content="I'm Sudipta Nandi, a Frontend Developer and Computer Science Engineering student. Explore my portfolio, React projects, technical skills, education and contact information."
+  />
 
   <meta name="author" content="Sudipta Nandi" />
   <meta name="robots" content="index, follow" />
@@ -27,163 +30,198 @@
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Sudipta Nandi" />
-  <meta property="og:description"
-    content="Explore the personal portfolio of Sudipta Nandi, a Frontend Developer and Computer Science Engineering student." />
+  <meta property="og:title" content="Sudipta Nandi | Frontend Developer" />
+  <meta
+    property="og:description"
+    content="Explore the personal portfolio of Sudipta Nandi, a Frontend Developer and Computer Science Engineering student."
+  />
   <meta property="og:url" content="https://sudiptanandi.vercel.app/" />
   <meta property="og:site_name" content="Sudipta Nandi Portfolio" />
+  <meta
+    property="og:image"
+    content="https://sudiptanandi.vercel.app/profile.png"
+  />
+  <meta
+    property="og:image:alt"
+    content="Sudipta Nandi - Frontend Developer"
+  />
 
-  <!-- Replace with your actual public profile image URL -->
-  <meta property="og:image" content="https://sudiptanandi.vercel.app/profile.png" />
-  <meta property="og:image:alt" content="Sudipta Nandi - Frontend Developer" />
-
-
-  <!-- Complete Personal Portfolio Structured Data -->
+  <!-- Structured Data: Person, Website, Webpage, Education and Projects -->
   <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Person",
-      "@id": "https://sudiptanandi.vercel.app/#person",
-      "name": "Sudipta Nandi",
-      "url": "https://sudiptanandi.vercel.app/",
-      "image": "https://sudiptanandi.vercel.app/profile.png",
-      "jobTitle": "Frontend Developer",
-      "description": "Sudipta Nandi is a Computer Science and Engineering student at Greater Kolkata College of Engineering and Management, affiliated with MAKAUT. He is interested in frontend development and building modern, responsive web applications.",
-      "affiliation": {
-        "@id": "https://sudiptanandi.vercel.app/#college"
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://sudiptanandi.vercel.app/#person",
+        "name": "Sudipta Nandi",
+        "url": "https://sudiptanandi.vercel.app/",
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://sudiptanandi.vercel.app/profile.png"
+        },
+        "jobTitle": "Frontend Developer",
+        "description": "Sudipta Nandi is a Computer Science and Engineering student at Greater Kolkata College of Engineering and Management, affiliated with MAKAUT, with an interest in frontend development and modern, responsive web applications.",
+        "affiliation": {
+          "@id": "https://sudiptanandi.vercel.app/#college"
+        },
+        "hasCredential": [
+          {
+            "@id": "https://sudiptanandi.vercel.app/#class-12"
+          },
+          {
+            "@id": "https://sudiptanandi.vercel.app/#class-10"
+          }
+        ],
+        "knowsAbout": [
+          "Frontend Development",
+          "React",
+          "HTML5",
+          "CSS3",
+          "Tailwind CSS",
+          "JavaScript",
+          "C",
+          "C++",
+          "Java",
+          "Python",
+          "Git",
+          "GitHub",
+          "GitHub Copilot",
+          "Vercel",
+          "Visual Studio Code"
+        ],
+        "sameAs": [
+          "https://github.com/Sudipta-05",
+          "https://www.linkedin.com/in/sudipta-nandi-9425b1345/"
+        ]
       },
-      "hasCredential": [
-        {
-          "@id": "https://sudiptanandi.vercel.app/#class-12"
-        },
-        {
-          "@id": "https://sudiptanandi.vercel.app/#class-10"
-        }
-      ],
-      "knowsAbout": [
-        "Frontend Development",
-        "React",
-        "HTML5",
-        "CSS3",
-        "Tailwind CSS",
-        "JavaScript",
-        "C",
-        "C++",
-        "Java",
-        "Python",
-        "Git",
-        "GitHub",
-        "GitHub Copilot",
-        "Vercel",
-        "Visual Studio Code"
-      ],
-      "sameAs": [
-        "https://github.com/Sudipta-05",
-        "https://www.linkedin.com/in/sudipta-nandi-9425b1345/"
-      ]
-    },
 
-    {
-      "@type": "CollegeOrUniversity",
-      "@id": "https://sudiptanandi.vercel.app/#college",
-      "name": "Greater Kolkata College of Engineering and Management",
-      "parentOrganization": {
+      {
+        "@type": "WebSite",
+        "@id": "https://sudiptanandi.vercel.app/#website",
+        "url": "https://sudiptanandi.vercel.app/",
+        "name": "Sudipta Nandi",
+        "publisher": {
+          "@id": "https://sudiptanandi.vercel.app/#person"
+        }
+      },
+
+      {
+        "@type": "WebPage",
+        "@id": "https://sudiptanandi.vercel.app/#webpage",
+        "url": "https://sudiptanandi.vercel.app/",
+        "name": "Sudipta Nandi | Frontend Developer",
+        "description": "Official portfolio of Sudipta Nandi, showcasing frontend development skills, projects, education and professional information.",
+        "isPartOf": {
+          "@id": "https://sudiptanandi.vercel.app/#website"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://sudiptanandi.vercel.app/profile.png"
+        },
+        "mainEntity": {
+          "@id": "https://sudiptanandi.vercel.app/#person"
+        }
+      },
+
+      {
         "@type": "CollegeOrUniversity",
-        "name": "Maulana Abul Kalam Azad University of Technology (MAKAUT)"
-      }
-    },
-
-    {
-     "@type": "EducationalOccupationalProgram",
-     "@id": "https://sudiptanandi.vercel.app/#btech",
-     "name": "Bachelor of Technology (B.Tech)",
-     "description": "Currently pursuing Bachelor of Technology in Computer Science and Engineering. Currently in 4th year. CGPA: 7.99 out of 10.",
-     "provider": {
-       "@id": "https://sudiptanandi.vercel.app/#college"
-      }
-    },
-
-    {
-      "@type": "EducationalOccupationalCredential",
-      "@id": "https://sudiptanandi.vercel.app/#class-12",
-      "name": "Higher Secondary (Class 12)",
-      "credentialCategory": "Higher Secondary Education",
-      "description": "Completed Higher Secondary education under the West Bengal Council of Higher Secondary Education (WBCHSE) in 2023 with 71.8%."
-    },
-
-    {
-      "@type": "EducationalOccupationalCredential",
-      "@id": "https://sudiptanandi.vercel.app/#class-10",
-      "name": "Secondary (Class 10)",
-      "credentialCategory": "Secondary Education",
-      "description": "Completed Secondary education under the West Bengal Board of Secondary Education (WBBSE) in 2021 with 85.7%."
-    },
-
-    {
-      "@type": "ItemList",
-      "@id": "https://sudiptanandi.vercel.app/#projects",
-      "name": "Sudipta Nandi's Featured Projects",
-      "numberOfItems": 4,
-      "itemListElement": [
-        {
-          "@type": "SoftwareSourceCode",
-          "name": "Amazon Clone",
-          "description": "A responsive e-commerce website inspired by Amazon, featuring a navigation bar, product categories and shopping sections.",
-          "url": "https://amazonclone-kappa-drab.vercel.app/",
-          "codeRepository": "https://github.com/Sudipta-05/Amazon_Clone",
-          "programmingLanguage": ["HTML", "CSS"],
-          "creator": {
-            "@id": "https://sudiptanandi.vercel.app/#person"
-          }
-        },
-
-        {
-          "@type": "SoftwareSourceCode",
-          "name": "Tic Tac Toe",
-          "description": "A classic Tic Tac Toe game where two players can play together with interactive game cells and a reset option.",
-          "url": "https://tictactoe-ten-zeta-10.vercel.app/",
-          "codeRepository": "https://github.com/Sudipta-05/Tic_Tac_Toe",
-          "programmingLanguage": ["HTML", "CSS", "JavaScript"],
-          "creator": {
-            "@id": "https://sudiptanandi.vercel.app/#person"
-          }
-        },
-
-        {
-          "@type": "SoftwareSourceCode",
-          "name": "Currency Converter",
-          "description": "A currency conversion application that allows users to select currencies and get exchange rates using an API.",
-          "url": "https://currencyconverter-henna-pi.vercel.app/",
-          "codeRepository": "https://github.com/Sudipta-05/currency_converter",
-          "programmingLanguage": ["HTML", "CSS", "JavaScript"],
-          "creator": {
-            "@id": "https://sudiptanandi.vercel.app/#person"
-          }
-        },
-
-        {
-          "@type": "SoftwareSourceCode",
-          "name": "iTask - Todo App",
-          "description": "A task management application built with React that allows users to add, edit, delete and manage their todos.",
-          "url": "https://itask-todo-app-five.vercel.app/",
-          "codeRepository": "https://github.com/Sudipta-05/iTask-Todo-App",
-          "programmingLanguage": [
-            "JavaScript",
-            "React",
-            "Tailwind CSS"
-          ],
-          "creator": {
-            "@id": "https://sudiptanandi.vercel.app/#person"
-          }
+        "@id": "https://sudiptanandi.vercel.app/#college",
+        "name": "Greater Kolkata College of Engineering and Management",
+        "parentOrganization": {
+          "@type": "CollegeOrUniversity",
+          "name": "Maulana Abul Kalam Azad University of Technology (MAKAUT)"
         }
-      ]
-    }
-  ]
-}
-</script>
+      },
 
+      {
+        "@type": "EducationalOccupationalProgram",
+        "@id": "https://sudiptanandi.vercel.app/#btech",
+        "name": "Bachelor of Technology (B.Tech)",
+        "description": "Currently pursuing Bachelor of Technology in Computer Science and Engineering. Currently in 4th year. CGPA: 7.99 out of 10.",
+        "provider": {
+          "@id": "https://sudiptanandi.vercel.app/#college"
+        }
+      },
+
+      {
+        "@type": "EducationalOccupationalCredential",
+        "@id": "https://sudiptanandi.vercel.app/#class-12",
+        "name": "Higher Secondary (Class 12)",
+        "credentialCategory": "Higher Secondary Education",
+        "description": "Completed Higher Secondary education under the West Bengal Council of Higher Secondary Education (WBCHSE) in 2023 with 71.8%."
+      },
+
+      {
+        "@type": "EducationalOccupationalCredential",
+        "@id": "https://sudiptanandi.vercel.app/#class-10",
+        "name": "Secondary (Class 10)",
+        "credentialCategory": "Secondary Education",
+        "description": "Completed Secondary education under the West Bengal Board of Secondary Education (WBBSE) in 2021 with 85.7%."
+      },
+
+      {
+        "@type": "ItemList",
+        "@id": "https://sudiptanandi.vercel.app/#projects",
+        "name": "Sudipta Nandi's Featured Projects",
+        "numberOfItems": 4,
+        "itemListElement": [
+          {
+            "@type": "SoftwareSourceCode",
+            "name": "Amazon Clone",
+            "description": "A responsive e-commerce website inspired by Amazon, featuring a navigation bar, product categories and shopping sections.",
+            "url": "https://amazonclone-kappa-drab.vercel.app/",
+            "codeRepository": "https://github.com/Sudipta-05/Amazon_Clone",
+            "programmingLanguage": ["HTML", "CSS"],
+            "creator": {
+              "@id": "https://sudiptanandi.vercel.app/#person"
+            }
+          },
+
+          {
+            "@type": "SoftwareSourceCode",
+            "name": "Tic Tac Toe",
+            "description": "A classic Tic Tac Toe game where two players can play together with interactive game cells and a reset option.",
+            "url": "https://tictactoe-ten-zeta-10.vercel.app/",
+            "codeRepository": "https://github.com/Sudipta-05/Tic_Tac_Toe",
+            "programmingLanguage": ["HTML", "CSS", "JavaScript"],
+            "creator": {
+              "@id": "https://sudiptanandi.vercel.app/#person"
+            }
+          },
+
+          {
+            "@type": "SoftwareSourceCode",
+            "name": "Currency Converter",
+            "description": "A currency conversion application that allows users to select currencies and get exchange rates using an API.",
+            "url": "https://currencyconverter-henna-pi.vercel.app/",
+            "codeRepository": "https://github.com/Sudipta-05/currency_converter",
+            "programmingLanguage": ["HTML", "CSS", "JavaScript"],
+            "creator": {
+              "@id": "https://sudiptanandi.vercel.app/#person"
+            }
+          },
+
+          {
+            "@type": "SoftwareSourceCode",
+            "name": "iTask - Todo App",
+            "description": "A task management application built with React that allows users to add, edit, delete and manage their todos.",
+            "url": "https://itask-todo-app-five.vercel.app/",
+            "codeRepository": "https://github.com/Sudipta-05/iTask-Todo-App",
+            "programmingLanguage": [
+              "JavaScript",
+              "React",
+              "Tailwind CSS"
+            ],
+            "creator": {
+              "@id": "https://sudiptanandi.vercel.app/#person"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 
 </head>
 
@@ -194,3 +232,4 @@
 </body>
 
 </html>
+```

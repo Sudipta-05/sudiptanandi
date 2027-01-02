@@ -89,7 +89,7 @@ function Projects() {
               <div className="overflow-hidden h-48 md:h-56 bg-(--projects-image-bg)">
                 <img
                   src={project.image}
-                  alt={`${project.title} preview`}
+                  alt={`Screenshot of ${project.title} project built by Sudipta Nandi`}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
               </div>
